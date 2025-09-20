@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "212640971271",
+    "project_id": "tchat-2e86a",
+    "storage_bucket": "tchat-2e86a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212640971271:android:ea3b3e14f0662b0c0688a2",
+        "android_client_info": {
+          "package_name": "com.example.tchat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "212640971271-1vssbvi1c2qgsg1psr7oa929js1us5ma.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tchat_app",
+            "certificate_hash": "5f93a1c1f48e8273a5b0db36c85ec56127741ffe"
+          }
+        },
+        {
+          "client_id": "212640971271-92l1fs9t73oi53duurtavolgej1714hn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0YllTU1sFxIMj-CvLepoX7c2_nCbDY50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "212640971271-92l1fs9t73oi53duurtavolgej1714hn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
